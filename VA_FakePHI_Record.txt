@@ -1,0 +1,14 @@
+
+*** TEST-ONLY — FAKE PHI ***
+VA Medical Record
+Name: Jeffrey Matthews
+Date of Birth: 09/12/1956
+SSN: 987-65-4321
+Medical Record Number: VA-793048152
+Visit Date: 02/10/2026
+Diagnosis: Type 2 diabetes mellitus (ICD-10 style)
+Prescribed Medication: Metformin
+Provider: Dr. Karen Liu
+Facility: VA Northern Virginia HCS
+Address: 1234 Liberty Ave, Herndon VA 20170
+Phone: (703) 555-0182
